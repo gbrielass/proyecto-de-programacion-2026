@@ -1,39 +1,40 @@
 import streamlit as st
 from datetime import datetime, time, timedelta, date
+from funcion_client import Evento
+import json
 
+#Presentacion de la app
 st.set_page_config(
-    page_title ="Autocine y de eventos", 
+    page_title ="Eventos", 
     page_icon="🎃🎬", 
     layout = "centered")
 
-st.title("Autocine y Gestion de eventos🎬")
+st.title("Gbrielas𝜗ৎ eventos𐃯")
+st.subheader("Seguridad y organizacion en sus eventos ")
 
-st.markdown("hola bienvenido a tu sistema creado por Gabriela para ayudarte a gestionar eventos")
+st.sidebar.title("Usuario")
+menu = st.sidebar.selectbox("",("Empresa","Cliente","Eventos del dia","Eliminar algun evento"))
 
-def crear_eventos(name, fecha, hora_inicio, hora_fin,):
-    inicio = datetime.combine(fecha, hora_inicio)
-    fin = datetime.combine(fecha, hora_fin)
-    duracion = fin - inicio 
 
-    if inicio>fin:
-        st.error("El horario de inicio tiene que ser menor que el del fin")
-    elif duracion > timedelta(hours = 4):
-        st.error("el evento debe durar maximo 4 horas")
-    else:
-        st.success("Evento guardado correctamente")
+if menu == "Cliente":
+    name = st.text_input("Nombre:")
+    name_event = st.text_input("Nombre del evento:")
+    event = st.selectbox("Que tipo de evento hara",("Boda","Feria","Gala","Fiesta","Karaoke","Baby Shower","Graduacion"))
+    fecha = st.date_input("Escriba fecha de su evento")
+    hora_inicio = st.time_input("Hora de inicio:")
+    hora_fin = st.time_input("Hora de fin:")
+    recursos = st.multiselect("Recursos a necesitar:",("Mesas y sillas","Escenario","Altar","alfombra","iluminacion ambiental","Musica en vivo","Bocinas","Carpas","Stand de comida","Globos","proyector","microfonos","Luz de escenario",))
+    personal = st.multiselect("Personal a necesitar:",("tecnico de proyeccion","tecnico de sonido","Tecnico de iluminacion","Banda","cantante","DJ","encargado del stand","meseros"))
 
-menu = st.sidebar.selectbox("Menu",
-                            ["Crear eventos", "Lista de eventos", "Recursos que disponemos"]
-                            )
-if menu == "Crear eventos":
-    st.header("Crear eventos")
-    st.subheader("Escriba, porfavor los datos de su eventos")
-    name = st.text_input("nombre:")
-    fecha = st.date_input("dia")
-    hora_inicio = st.time_input("inicio")
-    hora_fin = st.time_input("fin")
-   
+
+
     if st.button("Guardar evento"):
-        crear_eventos(name, fecha, hora_inicio, hora_fin,)
+      Evento.crear_eventos(name,event,name_event,recursos,fecha,hora_inicio,hora_fin)
 
-
+elif menu == "Eliminar":
+   option = st.selectbox("Que desea eliminar:","Empresa","Evento")
+   if option == "Empresa":
+      st.write("Rellene estas cosas para eliminar su empresa")
+      name_delete = st.text_input("Escriba nombre de su empresa:")
+      name_id = st.text_input("Escriba ID de su empresa")
+         
