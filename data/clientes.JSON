@@ -1,10 +1,34 @@
 {
-    "recursos": [
-            "Proyector Principal", 
-            "Equipo de sonido",
-            "Escenario",
-            "Iluminador de escena",
-            "Iluminador de noche",
-            "Stand de palomitas y snacks"
+    "Eventos": [
+        {
+            "nombre": "maria gabriela",
+            "ID": "12345678",
+            "Nombre del evento": "cama arros sopa,",
+            "Tipo de evento": "Boda",
+            "fecha": "2025-12-28",
+            "hora de inicio": "2025-12-28T11:30:00",
+            "hora de fin": "2025-12-28T18:11:00",
+            "recursos a necesitar": [
+                "Musica en vivo"
+            ],
+            "personal a necesitar": [
+                "cantante"
             ]
+        },
+        {
+            "nombre": "maria gabriela",
+            "ID": "12345678",
+            "Nombre del evento": "cama arros sopa,",
+            "Tipo de evento": "Fiesta",
+            "fecha": "2025-12-28",
+            "hora de inicio": "2025-12-28T11:30:00",
+            "hora de fin": "2025-12-28T18:11:00",
+            "recursos a necesitar": [
+                "Musica en vivo"
+            ],
+            "personal a necesitar": [
+                "cantante"
+            ]
+        }
+    ]
 }

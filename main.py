@@ -18,6 +18,7 @@ menu = st.sidebar.selectbox("",("Empresa","Cliente","Eventos del dia","Eliminar 
 
 if menu == "Cliente":
     name = st.text_input("Nombre:")
+    Id = st.text_input("ID:")
     name_event = st.text_input("Nombre del evento:")
     event = st.selectbox("Que tipo de evento hara",("Boda","Feria","Gala","Fiesta","Karaoke","Baby Shower","Graduacion"))
     fecha = st.date_input("Escriba fecha de su evento")
@@ -29,8 +30,7 @@ if menu == "Cliente":
 
 
     if st.button("Guardar evento"):
-      Evento.crear_eventos(name,event,name_event,recursos,fecha,hora_inicio,hora_fin)
-
+      Evento.crear_eventos(name,Id,name_event,event,fecha,hora_inicio,hora_fin,recursos,personal,)
 elif menu == "Eliminar":
    option = st.selectbox("Que desea eliminar:","Empresa","Evento")
    if option == "Empresa":
