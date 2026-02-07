@@ -1,34 +1,40 @@
 {
     "Eventos": [
         {
-            "nombre": "maria gabriela",
-            "ID": "12345678",
-            "Nombre del evento": "cama arros sopa,",
-            "Tipo de evento": "Boda",
-            "fecha": "2025-12-28",
-            "hora de inicio": "2025-12-28T11:30:00",
-            "hora de fin": "2025-12-28T18:11:00",
-            "recursos a necesitar": [
-                "Musica en vivo"
+            "name": "marilexys",
+            "Id": "12345679",
+            "name_event": "boda para mi sola",
+            "event": "Boda",
+            "fecha": "2026-02-07",
+            "hora_inicio": "18:38:00",
+            "hora_fin": "22:00:00",
+            "recursos": [
+                "Escenario",
+                "Mesas y sillas",
+                "Luz de escenario"
             ],
-            "personal a necesitar": [
-                "cantante"
-            ]
+            "personal": [
+                "tecnico de sonido"
+            ],
+            "empresa_id": "87654321"
         },
         {
-            "nombre": "maria gabriela",
-            "ID": "12345678",
-            "Nombre del evento": "cama arros sopa,",
-            "Tipo de evento": "Fiesta",
-            "fecha": "2025-12-28",
-            "hora de inicio": "2025-12-28T11:30:00",
-            "hora de fin": "2025-12-28T18:11:00",
-            "recursos a necesitar": [
-                "Musica en vivo"
+            "name": "marilexys",
+            "Id": "12345679",
+            "name_event": "boda para mi sola",
+            "event": "Boda",
+            "fecha": "2026-02-06",
+            "hora_inicio": "22:00:00",
+            "hora_fin": "23:00:00",
+            "recursos": [
+                "Escenario",
+                "Mesas y sillas",
+                "Luz de escenario"
             ],
-            "personal a necesitar": [
-                "cantante"
-            ]
+            "personal": [
+                "tecnico de sonido"
+            ],
+            "empresa_id": "87654321"
         }
     ]
 }
